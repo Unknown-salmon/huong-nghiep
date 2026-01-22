@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Hướng Nghiệp</title>
+
+  <!-- Gọi file CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🌱 Khám phá nghề nghiệp phù hợp</h1>
+  <p>Vui lòng chọn thông tin bên dưới</p>
+
+  <!-- Chọn tính cách -->
+  <label for="personality">Tính cách:</label>
+  <select id="personality">
+    <option value="">-- Chọn --</option>
+    <option value="logic">Logic, phân tích</option>
+    <option value="creative">Sáng tạo</option>
+    <option value="social">Giao tiếp</option>
+  </select>
+
+  <br><br>
+
+  <!-- Chọn sở thích -->
+  <label for="interest">Sở thích:</label>
+  <select id="interest">
+    <option value="">-- Chọn --</option>
+    <option value="tech">Công nghệ</option>
+    <option value="art">Nghệ thuật</option>
+    <option value="people">Con người</option>
+  </select>
+
+  <br><br>
+
+  <!-- Nút bấm -->
+  <button onclick="getCareer()">Xem nghề phù hợp</button>
+
+  <!-- Nơi hiển thị kết quả -->
+  <h2 id="result"></h2>
+
+  <!-- Gọi file JS -->
+  <script src="script.js"></script>
+</body>
+</html>
